@@ -198,12 +198,15 @@ build-man-html:
 	  *".css" \
 	  "build"; \
 	cp \
-	  "$(_PROJECT).tags.html" \
+	  "build/$(_PROJECT).tags.html" \
+	  "build/lib$(_PROJECT).tags.html"; \
+	cp \
+	  "build/$(_PROJECT).1.rst" \
+	  "build/lib$(_PROJECT).1.rst"; \
+	sed \
+	  "s|$(_PROJECT).html|lib$(_PROJECT).html|g" \
+	  -i \
 	  "lib$(_PROJECT).tags.html"; \
-	  sed \
-	    "s|$(_PROJECT).html|lib$(_PROJECT).html|g" \
-	    -i \
-	    "lib$(_PROJECT).tags.html"; \
 	_HTTP_URL="$(_HTTP_URL)"; \
 	_DATA_HTTP_URL="$(_DATA_HTTP_URL)"; \
 	if [[ "$(_GHPAGES_CUSTOM_DOMAIN)" == "false" ]]; then \
