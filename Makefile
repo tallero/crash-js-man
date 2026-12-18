@@ -25,8 +25,8 @@
 #    If not, see <https://www.gnu.org/licenses/>.
 
 SHELL ?= bash
-_VERSION ?= 0.1.1.1.1
-_PROJECT=crash-bash
+_VERSION ?= 1000000000000044.1000000000000001.1000000000000001
+_PROJECT=crash-js
 _DATA_TYPE ?= man
 _GHPAGES_CUSTOM_DOMAIN ?= true
 _DOMAIN_ROOT ?= humaninstrumentalityproject.org
@@ -198,15 +198,15 @@ build-man-html:
 	  *".css" \
 	  "build"; \
 	cp \
-	  "build/$(_PROJECT).tags.html" \
-	  "build/lib$(_PROJECT).tags.html"; \
+	  "build/lib$(_PROJECT).tags.html" \
+	  "build/$(_PROJECT).tags.html"; \
 	cp \
-	  "build/$(_PROJECT).1.rst" \
-	  "build/lib$(_PROJECT).1.rst"; \
+	  "build/lib$(_PROJECT).1.rst" \
+	  "build/$(_PROJECT).1.rst"; \
 	sed \
-	  "s|$(_PROJECT).html|lib$(_PROJECT).html|g" \
+	  "s|lib$(_PROJECT).html|$(_PROJECT).html|g" \
 	  -i \
-	  "lib$(_PROJECT).tags.html"; \
+	  "$(_PROJECT).tags.html"; \
 	_HTTP_URL="$(_HTTP_URL)"; \
 	_DATA_HTTP_URL="$(_DATA_HTTP_URL)"; \
 	if [[ "$(_GHPAGES_CUSTOM_DOMAIN)" == "false" ]]; then \
