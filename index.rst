@@ -28,10 +28,10 @@
 
 
 ==============================================================================
-Crash Bash library manual pages
+Crash Javascript library manual pages
 ==============================================================================
 
-.. [1]  |libcrash-bash|_
+.. [1]  |libcrash-js|_
 
         Brief library usage primer.
 
@@ -39,10 +39,10 @@ Crash Bash library manual pages
 See also
 ============
 
-.. [2]  |libcrash-js|_
+.. [2]  |libcrash-bash|_
 
-        Javascript implementation of the
-        Crash Bash library.
+        GNU Bash implementation of the
+        Crash Javascript library.
 
 
 .. [3]  |libcrash-gpg|_
@@ -64,7 +64,7 @@ See also
 .. [5]  `Library documentation`_
 
 
-.. [6]  `Crash Javascript library documentation`_
+.. [6]  `Crash Bash library documentation`_
 
 
 .. [7]  `Crash GPG library documentation`_
@@ -76,7 +76,7 @@ See also
 Bugs
 =======
 
-https://github.com/themartiancompany/crash-bash/-/issues
+https://github.com/themartiancompany/crash-js/-/issues
 
 
 Copyright

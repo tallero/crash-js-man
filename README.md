@@ -24,25 +24,25 @@
 [comment]: <> (with this program.)
 [comment]: <> (If not, see <https://www.gnu.org/licenses/>.)
 
-# Crash Bash library manual
+# Crash Javscript library manual
 
-[Crash Bash](
+[Crash Javascript](
   https://crash-bash.humaninstrumentalityproject.org)
 manuals.
 
 The manuals in HTML format are published on
-[`crash-bash.man.humaninstrumentalityproject.org`](
-  https://crash-bash.man.humaninstrumentalityproject.org).
+[`crash-js.man.humaninstrumentalityproject.org`](
+  https://crash-js.man.humaninstrumentalityproject.org).
 
 A mirror is on The Martian Company's
 Github on
-[`themartiancompany/crash-bash-man`](
-  https://github.com/themartiancompany/crash-bash-man).
+[`themartiancompany/crash-js-man`](
+  https://github.com/themartiancompany/crash-js-man).
 
 A mirror of the manuals in HTML format is on
 the repository's
 [Github pages](
-  https://themartiancompany.github.io/crash-bash-man).
+  https://themartiancompany.github.io/crash-js-man).
 
 ## Installation
 
@@ -56,5 +56,5 @@ make \
 
 ## License
 
-This program is released by Pellegrino Prevete under the terms
+The manuals are released by Pellegrino Prevete under the terms
 of the GNU Affero General Public License version 3.
